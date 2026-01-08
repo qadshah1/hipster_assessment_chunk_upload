@@ -1,0 +1,5 @@
+sku,name,price
+SKU001,Product A,100
+SKU002,Product B,200
+SKU001,Product A Updated,150
+SKU003,,300
